@@ -1,3 +1,6 @@
+[![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/chaseailab/ai/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/chaseailab/ai/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 [![make.fun bounty](https://make.fun/bounty/tiny-checkers-01-run-20261201/badge)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 
 # tiny-checkers
